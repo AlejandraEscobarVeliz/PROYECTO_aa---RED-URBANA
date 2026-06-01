@@ -162,4 +162,4 @@ if __name__ == "__main__":
         print(f"  Tiempo Dijkstra:             {elapsed:.3f}s")
 
     print(f"\nTiempo total: {time.time()-t0:.1f}s")
-    print("\n✓ Fase 2 completada.")
+    print("\n✓ Alcance Vehicular completado.")

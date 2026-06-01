@@ -171,4 +171,4 @@ if __name__ == "__main__":
         prev = lim
 
     print(f"\nTiempo total: {time.time()-t0:.1f}s")
-    print("\n✓ Fase 3 completada.")
+    print("\n✓ Diametro vial completado.")

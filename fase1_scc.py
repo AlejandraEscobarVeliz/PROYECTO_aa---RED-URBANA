@@ -124,4 +124,4 @@ if __name__ == "__main__":
     ]
     print(f"\nAristas dentro de la gigante:    {len(aristas_gigante):>10,}")
     print(f"\nTiempo total: {time.time()-t0:.1f}s")
-    print("\n✓ Fase 1 completada.")
+    print("\n✓ SCC completada.")

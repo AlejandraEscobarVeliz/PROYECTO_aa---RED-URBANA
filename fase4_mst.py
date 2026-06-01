@@ -151,4 +151,4 @@ if __name__ == "__main__":
     print(f"Aristas eliminadas:          {total_aristas - mst_aristas:>10,}")
     print(f"\nTiempo Kruskal:              {t_kruskal:>9.2f}s")
     print(f"Tiempo total:                {time.time()-t0:>9.1f}s")
-    print("\n✓ Fase 4 completada.")
+    print("\n✓ Red de emergencia minima completada.")
